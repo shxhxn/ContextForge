@@ -15,3 +15,11 @@ Features
 🖥️ Lightweight desktop application
 🔒 Fully local processing — your code never leaves your computer
 🤖 Compatible with ChatGPT, Claude, Gemini, DeepSeek, and most LLMs
+
+## Platform Support
+
+| Platform | Supported |
+|----------|-----------|
+| Windows 10/11 | ✅ |
+| macOS | ❌ Not yet |
+| Linux | ❌ Not yet |
